@@ -1,25 +1,69 @@
-# 🚀 Meu Portfólio Pessoal - Deborah Dangui
+# 💻 Deborah Dangui | Portfólio
 
-Este é o meu primeiro projeto de portfólio totalmente responsivo, desenvolvido para centralizar minhas redes sociais e praticar conceitos avançados de Front e Back-end.
+Portfólio profissional de desenvolvedora **Full Stack**, feito para apresentar meus projetos e captar clientes, com foco em **performance, acessibilidade, segurança e privacidade (LGPD)**.
 
-## 🛠️ Tecnologias Utilizadas
+🔗 **Ao vivo:** [devfull-dangui.com](https://devfull-dangui.com)
 
-- **HTML5**: Estruturação semântica.
-- **CSS3**: Layout com Flexbox, Media Queries e animações personalizadas.
-- **JavaScript**: Lógica de redirecionamento e manipulação do DOM.
-- **Font Awesome**: Ícones modernos.
+![Preview do portfólio no desktop](docs/preview.png)
 
-## 📱 Funcionalidades
+<p align="center">
+  <img src="docs/preview-mobile.png" alt="Preview do portfólio no celular" width="260" />
+</p>
 
-- [x] Design responsivo (ajusta em celulares e computadores).
-- [x] Animações de entrada (Fade In).
-- [x] Rodapé fixo (Sticky Footer).
-- [x] Links integrados com abertura em nova guia.
+<details>
+<summary>📸 Ver a página inteira</summary>
 
-## 🔗 Link do Projeto
+![Página inteira do portfólio](docs/preview-full.png)
 
-Você pode acessar o site ao vivo aqui: [CLIQUE AQUI PARA VER O SITE](https://devfull-dangui.github.io/dev_full_dangui/)
+</details>
+
+## ✨ Destaques
+
+- Design **dark mode** responsivo (mobile-first), com animações de entrada
+- Seções: Início, Sobre, Skills, Projetos e Contato
+- Formulário de contato com validação, **honeypot** e **reCAPTCHA v3**
+- Conformidade com a **LGPD**: consentimento explícito e [Política de Privacidade](lgpd.html)
+- SEO técnico: Open Graph, Twitter Card, Schema.org, `sitemap.xml` e `robots.txt`
+- Acessibilidade: HTML semântico, atributos ARIA e foco visível
+
+## 🛠️ Tecnologias
+
+HTML5 · CSS3 (Flexbox, Grid, variáveis CSS, Media Queries) · JavaScript (ES6+) · Formspree · Google reCAPTCHA v3 · Font Awesome · GitHub Pages
+
+## 🔒 Segurança e privacidade
+
+- Nenhuma chave secreta no repositório: apenas identificadores públicos (site key do reCAPTCHA e ID do formulário)
+- Domínio autorizado no Formspree e no reCAPTCHA, o que impede o uso por outros sites
+- Dados tratados com base no consentimento (LGPD, art. 7º, I)
+- Histórico do repositório auditado: sem `.env`, tokens ou credenciais
+
+## 📁 Estrutura
+
+```
+├── index.html      # página principal
+├── lgpd.html       # política de privacidade
+├── style.css       # estilos
+├── script.js       # menu, animações, validação e envio do formulário
+├── avatar.webp     # ilustração da seção "Sobre"
+├── og-image.png    # imagem de prévia (1280x640) para redes sociais
+├── sitemap.xml
+├── robots.txt
+├── CNAME           # domínio personalizado
+└── docs/           # prints usados neste README
+```
+
+## ▶️ Como rodar localmente
+
+```bash
+git clone https://github.com/devfull-dangui/dev_full_dangui.git
+cd dev_full_dangui
+# abra o index.html no navegador, ou use uma extensão como o Live Server
+```
+
+## 📬 Contato
+
+[LinkedIn](https://www.linkedin.com/in/devfull-dangui/) · [Instagram](https://www.instagram.com/devfull.dangui/) · [YouTube](https://www.youtube.com/@devfull.dangui) · devfull.dangui@gmail.com
 
 ---
 
-Feito por Deborah Dangui.
+Feito por **Deborah Dangui**.

@@ -1,10 +1,28 @@
-# Ignorar pastas de dependências ou builds
+# Dependências e builds
 node_modules/
 build/
+dist/
 npm-debug.log*
+yarn-error.log*
 
-# Ignorar variáveis de ambiente
+# Variáveis de ambiente e segredos (NUNCA versionar)
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+serviceAccount*.json
+secrets.*
+credentials.*
 
-# Ignorar logs
+# Logs
 *.log
+
+# Arquivos do sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
