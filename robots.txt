@@ -1,5 +1,5 @@
 # robots.txt — devfull-dangui.com
-# Atualizado: 2026-12-09
+# Atualizado: 2026-12-28
 
 # Permite todos os buscadores indexarem o site
 User-agent: *
@@ -7,6 +7,7 @@ Allow: /
 
 # Não indexar a página de política de privacidade
 Disallow: /lgpd.html
+Disallow: /acesso-restrito.html
 
 # Localização do sitemap
 Sitemap: https://devfull-dangui.com/sitemap.xml

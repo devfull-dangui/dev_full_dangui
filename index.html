@@ -70,7 +70,18 @@
         "url": "https://devfull-dangui.com/",
         "image": "https://devfull-dangui.com/og-image.png",
         "jobTitle": "Desenvolvedora Full Stack",
-        "description": "Desenvolvedora web full stack especializada em criar sites profissionais e experiências digitais de alta qualidade.",
+        "description": "Desenvolvedora Full Stack: aplicações web modernas, responsivas e seguras com HTML, CSS, JavaScript, React e Supabase, com formação em Cibersegurança, DevOps e Business Intelligence.",
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "React", "Supabase", "SQL", "Power BI", "Cibersegurança", "DevOps", "LGPD"],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Cruzeiro do Sul" },
+          { "@type": "CollegeOrUniversity", "name": "Anhanguera" }
+        ],
+        "makesOffer": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sites e landing pages" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas web" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lojas virtuais" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dashboards e análise de dados" } }
+        ],
         "email": "devfull.dangui@gmail.com",
         "sameAs": [
           "https://www.instagram.com/devfull.dangui/",
@@ -138,6 +149,8 @@
           <li><a href="#sobre" class="nav-link">Sobre</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <li><a href="#projetos" class="nav-link">Projetos</a></li>
+          <li><a href="#formacao" class="nav-link">Formação</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
           <li><a href="#contato" class="nav-link nav-cta">Contato</a></li>
         </ul>
       </div>
@@ -150,13 +163,17 @@
         <div class="hero-glow"></div>
       </div>
       <div class="hero-content">
+        <p class="hero-status reveal"><span class="hero-status-dot" aria-hidden="true"></span>Disponível para projetos e oportunidades</p>
         <p class="hero-eyebrow reveal">Desenvolvedora Full Stack</p>
         <h1 class="hero-title reveal reveal-delay-1">
           Deborah<br /><em>Dangui</em>
         </h1>
         <p class="hero-subtitle reveal reveal-delay-2">
-          Transformo ideias em experiências digitais que encantam e convertem.
+          Aplicações web modernas, prontas para crescer com o seu negócio.
         </p>
+        <ul class="hero-chips reveal reveal-delay-3" role="list" aria-label="Áreas de atuação">
+          <li>Front-end</li><li>Back-end</li><li>Banco de dados</li><li>Dados e BI</li><li>DevOps</li><li>Cibersegurança e LGPD</li>
+        </ul>
         <div class="hero-redes reveal reveal-delay-3">
           <a
             href="https://www.instagram.com/devfull.dangui/"
@@ -202,8 +219,7 @@
     <section id="sobre" class="section" aria-labelledby="sobre-titulo">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">Quem sou eu</span>
-          <h2 id="sobre-titulo" class="section-title">Sobre mim</h2>
+          <h2 id="sobre-titulo" class="section-heading">Sobre mim</h2>
         </div>
         <div class="sobre-grid">
           <div class="sobre-avatar reveal">
@@ -221,15 +237,28 @@
             </div>
           </div>
           <div class="sobre-texto reveal reveal-delay-1">
+            <h3 class="sobre-sub">Resumo profissional</h3>
             <p class="sobre-destaque">
-              Olá! Sou a <strong>Deborah Dangui</strong>, Desenvolvedora
-              Full-Stack e Analista de Dados em constante evolução, focada em
-              construir aplicações web modernas, escaláveis e eficientes.
-              Trabalho com desenvolvimento front-end e back-end, unindo design e
-              tecnologia para entregar soluções que colocam o seu negócio na
-              internet de forma profissional e estratégica.
+              Desenvolvedora Full Stack movida por aprendizado contínuo: estou
+              sempre estudando novas tecnologias e áreas complementares.
+              Graduada em Análise e Desenvolvimento de Sistemas, com foco em
+              aplicações web modernas, responsivas e escaláveis com HTML, CSS,
+              JavaScript, React, Vite, Material UI, Supabase, Vercel e Netlify.
+              Trago experiência profissional em atendimento ao público, setor
+              bancário e saúde pública, o que me ajuda a criar soluções práticas
+              para problemas reais. Pós-graduações em DevOps e em Segurança
+              Cibernética e Defesa contra Ameaças, com formação complementar em
+              Business Intelligence, Ciência de Dados e Inteligência Artificial.
             </p>
           </div>
+        </div>
+        <h3 class="sobre-sub sobre-sub-comp reveal">Competências técnicas</h3>
+        <div class="comp-grid reveal">
+          <div class="comp"><h4><i class="fas fa-laptop-code" aria-hidden="true"></i> Front-end</h4><p>HTML5, CSS3, JavaScript (ES6+), React, Vite, Material UI, design responsivo</p></div>
+          <div class="comp"><h4><i class="fas fa-database" aria-hidden="true"></i> Back-end e banco de dados</h4><p>Supabase (Auth e PostgreSQL), SQL</p></div>
+          <div class="comp"><h4><i class="fas fa-chart-pie" aria-hidden="true"></i> Dados e BI</h4><p>Microsoft Power BI, DAX, SQL Analytics, R, Python, Google Analytics</p></div>
+          <div class="comp"><h4><i class="fas fa-shield-halved" aria-hidden="true"></i> Segurança</h4><p>Fundamentos de cibersegurança, hacking ético (em andamento), reCAPTCHA, LGPD</p></div>
+          <div class="comp"><h4><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i> Ferramentas</h4><p>Git, GitHub, GitHub Pages, Netlify, Vercel, Figma, Trello</p></div>
         </div>
       </div>
     </section>
@@ -242,8 +271,7 @@
     >
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">O que eu domino</span>
-          <h2 id="skills-titulo" class="section-title">Skills</h2>
+          <h2 id="skills-titulo" class="section-heading">Skills</h2>
         </div>
         <div class="skills-grid">
           <article class="skill-card reveal" style="--delay: 0.1s">
@@ -356,144 +384,122 @@
     <section id="projetos" class="section" aria-labelledby="projetos-titulo">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">O que já fiz</span>
-          <h2 id="projetos-titulo" class="section-title">Projetos</h2>
+          <h2 id="projetos-titulo" class="section-heading">Projetos</h2>
         </div>
         <div class="projetos-grid">
           <article class="projeto-card reveal" style="--delay: 0.1s">
-            <div class="projeto-thumb" aria-hidden="true">
-              <div class="projeto-thumb-bg projeto-1"></div>
-              <div class="projeto-thumb-icon">
-                <i class="fas fa-graduation-cap"></i>
-              </div>
-            </div>
+            <div class="projeto-thumb"><img src="assets/projetos/rpm-motors.webp" alt="Tela inicial da loja RPM Motors com o catálogo de motos esportivas" width="800" height="450" loading="lazy" decoding="async" /></div>
             <div class="projeto-info">
-              <span class="projeto-tag">Educacional</span>
-              <h3 class="projeto-nome">Bee Garden Code 🐝</h3>
-              <p class="projeto-desc">
-                Plataforma educacional gamificada para aprendizado interativo de
-                programação.
-              </p>
-              <div class="projeto-techs" aria-label="Tecnologias usadas">
-                <span>HTML</span><span>CSS</span><span>JS</span>
-              </div>
-              <div class="projeto-links">
-                <a
-                  href="https://devfull-dangui.github.io/BeeGardenCode/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="projeto-link"
-                  aria-label="Ver demonstração do projeto Site Educacional Gamificado"
-                >
-                  <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-                  Demo
-                </a>
-                <a
-                  href="https://github.com/devfull-dangui/BeeGardenCode"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="projeto-link"
-                  aria-label="Ver código no GitHub do projeto BeeGardenCode"
-                >
-                  <i class="fab fa-github" aria-hidden="true"></i> GitHub
-                </a>
-              </div>
+              <span class="projeto-tag">E-commerce</span>
+              <h3 class="projeto-nome">RPM Motors 🏍️</h3>
+              <p class="projeto-desc">Loja virtual de uma concessionária de motos esportivas: catálogo com busca e filtro por categoria, detalhe do produto, carrinho e checkout com pagamento simulado.</p>
+              <div class="projeto-techs" aria-label="Tecnologias usadas"><span>React</span><span>Vite</span><span>Material UI</span><span>React Hook Form</span><span>Zod</span></div>
+              <a href="https://rpm-motors-dangui.netlify.app/produtos" target="_blank" rel="noopener noreferrer" class="projeto-btn" aria-label="Visitar site: RPM Motors 🏍️ (abre em nova guia)">
+                Visitar site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
             </div>
           </article>
-
-          <article class="projeto-card reveal" style="--delay: 0.3s">
-            <div class="projeto-thumb" aria-hidden="true">
-              <div class="projeto-thumb-bg projeto-2"></div>
-              <div class="projeto-thumb-icon">
-                <i class="fas fa-heartbeat"></i>
-              </div>
-            </div>
+          <article class="projeto-card reveal" style="--delay: 0.2s">
+            <div class="projeto-thumb"><img src="assets/projetos/ubs06-dashboard.webp" alt="Tela de login do Dashboard UBS 06" width="800" height="450" loading="lazy" decoding="async" /></div>
             <div class="projeto-info">
               <span class="projeto-tag">Saúde</span>
               <h3 class="projeto-nome">Dashboard UBS 06 🏥</h3>
-              <p class="projeto-desc">
-                Sistema de acompanhamento de Hipertensos, Diabéticos e Saúde
-                Mental.
-              </p>
-              <div class="projeto-techs" aria-label="Tecnologias usadas">
-                <span>HTML</span><span>CSS</span><span>JS</span
-                ><span>Supabase</span>
-              </div>
-              <div class="projeto-links">
-                <a
-                  href="https://devfull-dangui.github.io/ubs06-dashboard/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="projeto-link"
-                  aria-label="Ver demonstração do Dashboard UBS 06"
-                >
-                  <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-                  Demo
-                </a>
-                <a
-                  href="https://github.com/devfull-dangui/ubs06-dashboard"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="projeto-link"
-                  aria-label="Ver código no GitHub do Dashboard UBS 06"
-                >
-                  <i class="fab fa-github" aria-hidden="true"></i> GitHub
-                </a>
-              </div>
+              <p class="projeto-desc">Painel para acompanhamento de pacientes com hipertensão, diabetes e saúde mental, com login, cadastro e status de receitas. Acesso restrito, com dados protegidos pela LGPD.</p>
+              <div class="projeto-techs" aria-label="Tecnologias usadas"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div>
+              <a href="acesso-restrito.html" target="_blank" rel="noopener noreferrer" class="projeto-btn" aria-label="Visitar site: Dashboard UBS 06 🏥 (abre em nova guia)">
+                Visitar site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
             </div>
           </article>
-
           <article class="projeto-card reveal" style="--delay: 0.3s">
-            <div class="projeto-thumb" aria-hidden="true">
-              <div class="projeto-thumb-bg projeto-3"></div>
-              <div class="projeto-thumb-icon">
-                <i class="fas fa-search"></i>
-              </div>
-            </div>
+            <div class="projeto-thumb"><img src="assets/projetos/buscadev.webp" alt="Tela inicial do BuscaDev, que compara o perfil do usuário com vagas de tecnologia" width="800" height="450" loading="lazy" decoding="async" /></div>
             <div class="projeto-info">
               <span class="projeto-tag">Vagas</span>
-              <h3 class="projeto-nome">BuscaDev</h3>
-              <p class="projeto-desc">
-                Compare seu perfil com vagas de tecnologia. Não estude tudo.
-                Estude o que as vagas pedem.
-              </p>
-              <div class="projeto-techs" aria-label="Tecnologias usadas">
-                <span>HTML</span><span>CSS</span><span>JS</span>
-              </div>
-              <div class="projeto-links">
-                <a
-                  href="https://devfull-dangui.github.io/skillmatch-web/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="projeto-link"
-                  aria-label="Ver demonstração do BuscaDev"
-                >
-                  <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-                  Demo
-                </a>
-                <a
-                  href="https://github.com/devfull-dangui/skillmatch-web"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="projeto-link"
-                  aria-label="Ver código no GitHub do BuscaDev"
-                >
-                  <i class="fab fa-github" aria-hidden="true"></i> GitHub
-                </a>
-              </div>
+              <h3 class="projeto-nome">BuscaDev 🔎</h3>
+              <p class="projeto-desc">Compare o seu perfil com vagas de tecnologia e descubra o que estudar primeiro. Não estude tudo: estude o que as vagas pedem.</p>
+              <div class="projeto-techs" aria-label="Tecnologias usadas"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <a href="https://devfull-dangui.github.io/skillmatch-web/" target="_blank" rel="noopener noreferrer" class="projeto-btn" aria-label="Visitar site: BuscaDev 🔎 (abre em nova guia)">
+                Visitar site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+          <article class="projeto-card reveal" style="--delay: 0.1s">
+            <div class="projeto-thumb"><img src="assets/projetos/bee-garden-code.webp" alt="Tela inicial do Bee Garden Code, com uma abelha e as trilhas de HTML, CSS e JavaScript" width="800" height="450" loading="lazy" decoding="async" /></div>
+            <div class="projeto-info">
+              <span class="projeto-tag">Educacional</span>
+              <h3 class="projeto-nome">Bee Garden Code 🐝</h3>
+              <p class="projeto-desc">Plataforma gamificada para aprender HTML, CSS e JavaScript guiando uma abelha por um jardim encantado, com 60 níveis em cada trilha.</p>
+              <div class="projeto-techs" aria-label="Tecnologias usadas"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <a href="https://devfull-dangui.github.io/BeeGardenCode/" target="_blank" rel="noopener noreferrer" class="projeto-btn" aria-label="Visitar site: Bee Garden Code 🐝 (abre em nova guia)">
+                Visitar site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+          <article class="projeto-card reveal" style="--delay: 0.2s">
+            <div class="projeto-thumb"><div class="projeto-thumb-bg projeto-1" aria-hidden="true"></div><div class="projeto-thumb-icon" aria-hidden="true"><i class="fas fa-leaf"></i></div></div>
+            <div class="projeto-info">
+              <span class="projeto-tag">UX/UI</span>
+              <h3 class="projeto-nome">Receitas Saudáveis 🥗</h3>
+              <p class="projeto-desc">Landing page de receitas saudáveis, projetada no Figma. Desafio de Projeto da DIO com foco em UX/UI e hierarquia visual.</p>
+              <div class="projeto-techs" aria-label="Tecnologias usadas"><span>Figma</span><span>UX/UI</span></div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== CONTATO ===== -->
-    <section id="contato" class="section" aria-labelledby="contato-titulo">
+<!-- ===== FORMAÇÃO E CURSOS ===== -->
+    <section id="formacao" class="section section-alt" aria-labelledby="formacao-titulo">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">Vamos trabalhar juntos</span>
-          <h2 id="contato-titulo" class="section-title">Contato</h2>
-          <p class="section-desc">Tem um projeto em mente? Conta pra mim!</p>
+          <h2 id="formacao-titulo" class="section-heading">Formação e cursos</h2>
+        </div>
+        <h3 class="bloco-titulo reveal">Formação acadêmica</h3>
+        <div class="formacao-grid reveal">
+          <article class="fcard"><span class="fcard-tag">Graduação</span><h4>Tecnologia em Análise e Desenvolvimento de Sistemas</h4></article>
+          <article class="fcard"><span class="fcard-tag">Pós-graduação</span><h4>Segurança Cibernética e Defesa contra Ameaças</h4><h4>DevOps</h4></article>
+        </div>
+        <h3 class="bloco-titulo reveal">Cursos e certificações</h3>
+        <ul class="cursos-lista reveal" role="list">
+            <li class="curso"><i class="fas fa-brain" aria-hidden="true"></i><div><h4>Fundamentos de IA</h4><div class="meta">Cisco Networking Academy · SENAI-SC/CDI · nov/2026</div><p>Aprendizado de máquina, redes neurais, deep learning e IA generativa. Certificado e insígnia digital Credly.</p></div></li>
+            <li class="curso"><i class="fas fa-shield-halved" aria-hidden="true"></i><div><h4>Introdução à Cibersegurança</h4><div class="meta">Cisco Networking Academy · SENAI-SC/CDI · nov/2026</div><p>Princípios de segurança, ameaças e ataques cibernéticos, proteção de dados e dispositivos. Certificado e insígnia digital Credly.</p></div></li>
+            <li class="curso"><i class="fas fa-chart-pie" aria-hidden="true"></i><div><h4>Microsoft Power BI para Business Intelligence e Data Science</h4><div class="meta">Data Science Academy · 72 h · mai/2025</div><p>Power BI, DAX, SQL Analytics, R e Python; machine learning, IA e séries temporais; estudo de caso com Microsoft Power Platform.</p></div></li>
+            <li class="curso"><i class="fab fa-react" aria-hidden="true"></i><div><h4>Desenvolvimento Front-End (React)</h4><div class="meta">SENAI SC</div><p>Projeto final: RPM Motors, e-commerce em React.</p></div></li>
+            <li class="curso"><i class="fas fa-user-secret" aria-hidden="true"></i><div><h4>Hacker Ético <span class="status-and">Em andamento</span></h4><div class="meta">Cisco Networking Academy</div></div></li>
+            <li class="curso"><i class="fab fa-python" aria-hidden="true"></i><div><h4>Fundamentos de Ciência de Dados com Python <span class="status-and">Em andamento</span></h4><div class="meta">Cisco Networking Academy</div></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section id="servicos" class="section" aria-labelledby="servicos-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="servicos-titulo" class="section-heading">Serviços</h2>
+        </div>
+        <div class="servicos-grid">
+          <article class="servico-card reveal"><i class="fas fa-laptop-code" aria-hidden="true"></i><h3>Sites e landing pages</h3><p>Páginas rápidas, responsivas e otimizadas para buscadores, feitas para transformar visitas em contatos.</p></article>
+          <article class="servico-card reveal"><i class="fas fa-database" aria-hidden="true"></i><h3>Sistemas web</h3><p>Aplicações com login, banco de dados e painel administrativo sob medida para o seu processo.</p></article>
+          <article class="servico-card reveal"><i class="fas fa-cart-shopping" aria-hidden="true"></i><h3>Lojas virtuais</h3><p>Catálogo, carrinho e checkout para vender online com uma experiência simples.</p></article>
+          <article class="servico-card reveal"><i class="fas fa-chart-line" aria-hidden="true"></i><h3>Dashboards e dados</h3><p>Painéis em Power BI e na web que mostram os números do negócio com clareza.</p></article>
+          <article class="servico-card reveal"><i class="fas fa-shield-halved" aria-hidden="true"></i><h3>Segurança e LGPD</h3><p>Boas práticas de segurança e adequação à Lei Geral de Proteção de Dados.</p></article>
+          <article class="servico-card servico-cta reveal"><h3>Orçamento sob consulta</h3><p>Conte a sua ideia e receba uma proposta.</p><a href="#contato" class="projeto-btn">Falar sobre meu projeto <i class="fas fa-arrow-right" aria-hidden="true"></i></a></article>
+        </div>
+        <h3 class="bloco-titulo reveal">Como eu trabalho</h3>
+        <ol class="processo reveal" role="list">
+          <li class="passo"><b>01</b><h4>Conversa</h4><p>Entendo o seu objetivo e o seu público.</p></li>
+          <li class="passo"><b>02</b><h4>Proposta</h4><p>Escopo, prazo e investimento claros.</p></li>
+          <li class="passo"><b>03</b><h4>Desenvolvimento</h4><p>Você acompanha cada etapa.</p></li>
+          <li class="passo"><b>04</b><h4>Entrega e suporte</h4><p>Publicação e acompanhamento depois do lançamento.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="section section-contato" aria-labelledby="contato-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="contato-titulo" class="section-heading">Quer me contratar?</h2>
         </div>
 
         <div class="contato-wrapper reveal">
@@ -661,7 +667,7 @@
               />
               <label for="consentimento">
                 Li e concordo com a
-                <a href="lgpd.html" class="lgpd-link" target="_blank"
+                <a href="lgpd.html" class="lgpd-link" target="_blank" rel="noopener noreferrer"
                   >Política de Privacidade</a
                 >
                 e autorizo o uso dos meus dados para contato.
@@ -806,7 +812,8 @@
             ></a>
           </nav>
         </div>
-        <div class="footer-bottom">
+      </div>
+      <div class="footer-bottom">
           <p>
             &copy; 2026 Deborah Dangui —
             <a href="mailto:devfull.dangui@gmail.com"
@@ -816,10 +823,11 @@
           <nav aria-label="Links legais">
             <a href="lgpd.html">Política de Privacidade</a>
           </nav>
-        </div>
       </div>
     </footer>
 
+    <!-- WhatsApp -->
+    <a href="https://wa.me/554788098098?text=Ol%C3%A1%2C%20Deborah!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" class="btn-whats" aria-label="Conversar pelo WhatsApp (abre em nova guia)"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
     <!-- Botão voltar ao topo -->
     <button
       class="btn-topo"
